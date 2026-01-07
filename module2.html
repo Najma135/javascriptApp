@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module Sum</title>
+</head>
+<body>
+
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <button id="btn">Add</button>
+
+    <p id="demo"></p>
+
+    <script type="module">
+        import { addNumbers } from "./module2.js";
+
+        document.getElementById("btn").addEventListener("click", () => {
+            const n1 = Number(document.getElementById("num1").value);
+            const n2 = Number(document.getElementById("num2").value);
+
+            const result = addNumbers(n1, n2);
+
+            document.getElementById("demo").innerHTML =
+                `Sum of ${n1} and ${n2} is ${result}`;
+        });
+    </script>
+
+</body>
+</html>
